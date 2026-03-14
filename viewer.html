@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Face Match Results</title>
+  <style>
+    /* paste all CSS from the widget above */
+  </style>
+</head>
+<body>
+  <!-- paste all HTML/JS from the widget above -->
+
+  <script>
+    // Replace the SAMPLE object with a fetch from results.json:
+    fetch('results.json')
+      .then(r => r.json())
+      .then(data => loadResults(data));
+  </script>
+</body>
+</html>
